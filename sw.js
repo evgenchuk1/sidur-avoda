@@ -1,4 +1,4 @@
-const CACHE = 'sidur-evoda-v31';
+const CACHE = 'sidur-evoda-v32';
 const ASSETS = ['./', './index.html', './manifest.json', './et-mark.png', './et-logo.jpg', './icon-192.png', './icon-512.png'];
 
 self.addEventListener('install', e => {
